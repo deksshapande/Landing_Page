@@ -1,3 +1,7 @@
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     margin: 0;
     font-family: 'Open Sans', sans-serif;
@@ -5,6 +9,7 @@ body {
     color: #333;
 }
 
+/* Header */
 header {
     display: flex;
     justify-content: space-between;
@@ -26,14 +31,23 @@ nav a {
     font-weight: 600;
 }
 
-nav a:hover {
+nav a:hover, nav a.active {
     text-decoration: underline;
 }
 
+/* Hero */
 .hero {
+    background-image: url('stories.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 50vh; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
     text-align: center;
-    padding: 60px 20px;
-    background: linear-gradient(to right, #ffecd2, #fcb69f);
 }
 
 .hero h1 {
@@ -44,18 +58,18 @@ nav a:hover {
 }
 
 .hero p {
-    font-size: 1.5rem; /* bigger text */
-    font-weight: bold; /* makes it bold */
-    color: #fff; /* white text */
-    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.8); /* shadow for visibility */
-    max-width: 700px; /* keeps it from stretching too wide */
-    margin: 20px auto; /* centers it */
-    background-color: rgba(0, 0, 0, 0.5); /* black, 50% transparent */
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #fff;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.8);
+    max-width: 700px;
+    margin: 20px auto;
+    background-color: rgba(0, 0, 0, 0.5);
     padding: 10px 20px;
     border-radius: 8px;
 }
 
-
+/* Button */
 .btn {
     display: inline-block;
     padding: 12px 25px;
@@ -70,6 +84,7 @@ nav a:hover {
     background-color: #ff3b2e;
 }
 
+/* Featured */
 .featured {
     padding: 40px 20px;
     text-align: center;
@@ -108,6 +123,7 @@ nav a:hover {
     font-weight: bold;
 }
 
+/* Benefits */
 .benefits {
     background-color: #ffe0b5;
     padding: 30px 20px;
@@ -127,6 +143,46 @@ nav a:hover {
     font-weight: bold;
 }
 
+/* Contact Section */
+.contact {
+    padding: 50px 20px;
+    background-color: #fff3e0;
+    text-align: center;
+}
+
+.contact h2 {
+    color: #ff6f61;
+    font-family: 'Pacifico', cursive;
+}
+
+.contact p {
+    max-width: 600px;
+    margin: 10px auto 30px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    max-width: 400px;
+    margin: auto;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-family: inherit;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+}
+
+/* CTA */
 .cta {
     text-align: center;
     padding: 50px 20px;
@@ -134,6 +190,7 @@ nav a:hover {
     color: white;
 }
 
+/* Footer */
 footer {
     text-align: center;
     padding: 15px;
@@ -141,16 +198,21 @@ footer {
     color: white;
 }
 
-.hero {
-    background-image: url('stories.jpg');
-    background-size: cover;
-    background-position: center;
-    height: 50vh; 
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    color: white;
-    text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+/* About Page */
+.about-page {
+    text-align: center;
+    padding: 60px 20px;
+    max-width: 800px;
+    margin: auto;
 }
 
+.about-page h1 {
+    color: #ff6f61;
+    font-family: 'Pacifico', cursive;
+    margin-bottom: 20px;
+}
+
+.about-page p {
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
